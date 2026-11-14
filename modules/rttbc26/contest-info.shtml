@@ -36,7 +36,7 @@
         class="bi" width="16" height="16" role="img" aria-label="Google">
         <title id="google-label-mouseover-rttbc26-horses">Google</title>
         <use xlink:href="#google" />
-      </svg><br>Horses</a>
+      </svg>&nbsp;Horses</a>
   </p>
   <p class="module-button-wrapper"><a class="btn btn-secondary" href="/contests/rttbc26/pdf/BCCS-Points_2026-10-12.pdf" target="_blank" rel="noopener noreferrer" role="button"><svg class="bi"
         width="16" height="16" role="img" aria-label="PDF">
