@@ -108,7 +108,7 @@
           <!--begin right column-->
           <!--include virtual="/modules/rttr153/contest-info.shtml" -->
 
-          <!--include virtual="/modules/resources-rttr.html" -->
+          <!--#include virtual="/modules/resources-rttr.html" -->
           <!--div class="round-border"-->
             <!--include virtual="/modules/stakes-nominations-rttr.html"-->
           <!--/div-->
