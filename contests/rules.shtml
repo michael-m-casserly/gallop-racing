@@ -601,7 +601,7 @@
           <h6 class="accordion-header" id="headingRulesRTTBC">
             <button class="accordion-button" type="button" data-bs-toggle="collapse"
               data-bs-target="#collapseRulesRTTBC" aria-expanded="false" aria-controls="collapseRulesRTTBC">
-              RTTBC (RBC)
+              RTTBC (RBC), as of RTTBC26
             </button>
           </h6>
           <div id="collapseRulesRTTBC" class="accordion-collapse collapse show" role="region" aria-labelledby="headingRulesRTTBC"
@@ -658,7 +658,7 @@
           <h6 class="accordion-header" id="headingRulesRTTR">
             <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
               data-bs-target="#collapseRulesRTTR" aria-expanded="false" aria-controls="collapseRulesRTTR">
-              RTTR (RTR)
+              RTTR (RTR), as of RTTR152
             </button>
           </h6>
           <div id="collapseRulesRTTR" class="accordion-collapse collapse" role="region" aria-labelledby="headingRulesRTTR"
